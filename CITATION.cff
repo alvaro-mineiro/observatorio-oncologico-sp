@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se usar dados, indicadores, mapas ou figuras deste painel, cite-o como abaixo."
+title: "Painel da Atenção Oncológica do SUS"
+type: dataset
+authors:
+  - name: "CEPE GERA · Faculdade de Saúde Pública da USP"
+date-released: 2026-12-06
+version: "2026-12-06"
+license: "CC-BY-4.0"
+url: "https://alvaro-mineiro.github.io/observatorio-oncologico-sp/"
+keywords:
+  - "câncer"
+  - "oncologia"
+  - "SUS"
+  - "São Paulo"
+  - "regionalização"
+  - "acesso"

@@ -1,10 +1,12 @@
-Painel da Atenção Oncológica do SUS — site gerado em 29/11/2026 20:41
+Painel da Atenção Oncológica do SUS — site gerado em 06/12/2026 10:34
 
 O QUE TEM NESTA PASTA
   index.html      o painel (leve: só a estrutura, os territórios e a população)
   dados/          os dados de cada base, baixados quando uma aba ou consulta precisa (não apague)
   abrir_no_computador.command / .bat  abre o painel no computador (Mac / Windows), ver abaixo
   vercel.json     configuração de cache para o Vercel (ignorada em outros serviços)
+  CITATION.cff    como citar (o GitHub mostra o botão “Cite this repository”)
+  LICENSE.txt     licença de uso (CC BY 4.0: uso livre, citando a fonte)
 
 PUBLICAR NO VERCEL (uma vez instalado o Node.js: https://nodejs.org)
   1. No Terminal:   cd "/Users/alvaromineiro/Documents/anan_data/analise_quanti_projeto/observatorio_site"

@@ -1,0 +1,11 @@
+Painel da Atenção Oncológica do SUS — CEPE GERA · Faculdade de Saúde Pública da USP
+
+Conteúdo (indicadores, tabelas, mapas, gráficos e textos) licenciado sob Creative Commons Atribuição 4.0 Internacional
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/deed.pt-br
+
+Você pode copiar, redistribuir, adaptar e usar para qualquer fim, desde que CITE A FONTE, indique se fez alterações e
+não sugira que os autores endossam o seu uso. Como citar: veja CITATION.cff ou a página inicial do painel.
+
+
+Os dados de origem são públicos (DATASUS, FOSP, IBGE, PNUD/IPEA/FJP, ANS, MDS, Ministério da Saúde) e seguem os termos
+de cada fonte.
