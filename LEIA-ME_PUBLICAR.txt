@@ -1,4 +1,4 @@
-Painel da Atenção Oncológica do SUS — site gerado em 06/12/2026 10:34
+Painel da Atenção Oncológica do SUS — site gerado em 06/12/2026 21:17
 
 O QUE TEM NESTA PASTA
   index.html      o painel (leve: só a estrutura, os territórios e a população)
